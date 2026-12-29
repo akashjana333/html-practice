@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Community Library | Lec 05</title>
+    <style>
+        table,
+        tr,
+        td,
+        th {
+            border: 1px solid black;
+            border-collapse: collapse;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Community Library</h1>
+    <p><small>Open every day from 9 AM to 8 PM</small></p>
+    <div>
+        <h2>Book Categories</h2>
+        <ul>
+            <li>Fiction
+                <ul>
+                    <li>Novels</li>
+                    <li>Short Stories</li>
+                </ul>
+            </li>
+            <li>Poetry</li>
+            <li>Non-Fiction
+                <ul>
+                    <li>History</li>
+                    <li>Science</li>
+                </ul>
+            </li>
+        </ul>
+    </div>
+    <div>
+        <h2>Shelf Numbers</h2>
+        <ol start="5">
+            <li>Fiction Shelf</li>
+            <li value="10">Poetry Shelf</li>
+            <li>Science Shelf</li>
+        </ol>
+    </div>
+    <div>
+        <h2>Library Terms</h2>
+        <dl>
+            <dt>Catalogue</dt>
+            <dd>List of all books in the library</dd>
+            <dt>Borrow</dt>
+            <dd>Take a book home for some days</dd>
+            <dt>Return</dt>
+            <dd>Give the book back on time</dd>
+        </dl>
+    </div>
+    <div>
+        <h2>Book Record</h2>
+        <table>
+            <caption>Books Issued This Month</caption>
+            <thead>
+                <tr>
+                    <th rowspan="2">Category</th>
+                    <th colspan="2">Copies</th>
+                    <th rowspan="2">Status</th>
+                </tr>
+                <tr>
+                    <th>Issued</th>
+                    <th>Available</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Fiction</td>
+                    <td>45</td>
+                    <td>48</td>
+                    <td>Open</td>
+                </tr>
+                <tr>
+                    <td>Poetry</td>
+                    <td>40</td>
+                    <td>35</td>
+                    <td>Open</td>
+                </tr>
+                <tr>
+                    <td>Science</td>
+                    <td>38</td>
+                    <td>42</td>
+                    <td>Open</td>
+                </tr>
+            </tbody>
+            <tfoot>
+                <tr>
+                    <th colspan="3">Total</th>
+                    <th>248</th>
+                </tr>
+            </tfoot>
+        </table>
+    </div>
+    <p><small>Please return books within 14 days.</small></p>
+</body>
+
+</html>
