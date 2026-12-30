@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Morning Market | Table Revision</title>
+    <style>
+        table,tr,th,td{
+            border: 1px solid black;
+            border-collapse: collapse;
+        }
+    </style>
+</head>
+<body>
+    <div>
+        <h1>Morning Market</h1>
+        <p><small>Open every day from 6 AM to 12 PM</small></p>
+        <h2>Stall Categories</h2>
+        <ul>
+            <li>Fruits
+                <ul>
+                    <li>Apple</li>
+                    <li>Banana</li>
+                </ul>
+            </li>
+            <li>Vegetables
+                <ul>
+                    <li>Potato</li>
+                    <li>Onion</li>
+                </ul>
+            </li>
+        </ul>
+    </div>
+    <div>
+        <h2>Price List</h2>
+        <table>
+            <caption>Today's Prices</caption>
+            <thead>
+                <tr>
+                    <th rowspan="2">Category</th>
+                    <th rowspan="2">Item</th>
+                    <th colspan="2">Price</th>
+                </tr>
+                <tr>
+                    <th>Per Kg</th>
+                    <th>Per Dozen</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td rowspan="2">Fruits</td>
+                    <td>Apple</td>
+                    <td>Rs 120</td>
+                    <td>Rs 600</td>
+                </tr>
+                <tr>
+                    <td>Banana</td>
+                    <td>Rs 60</td>
+                    <td>Rs 70</td>
+                </tr>
+                <tr>
+                    <td rowspan="2">Vegetables</td>
+                    <td>Potato</td>
+                    <td>Rs 30</td>
+                    <td>-</td>
+                </tr>
+                <tr>
+                    <td>Onion</td>
+                    <td>Rs 40</td>
+                    <td>-</td>
+                </tr>
+            </tbody>
+            <tfoot>
+                <tr>
+                    <th colspan="3">Total Items</th>
+                    <th>4</th>
+                </tr>
+            </tfoot>
+        </table>
+    </div>
+    <p><small>Prices may change every morning.</small></p>
+</body>
+</html>
